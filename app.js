@@ -3421,14 +3421,21 @@ function commandIllustration(iconName) {
         <circle class="ci-goals-shockwave" cx="48" cy="46" r="11"></circle>
         <path class="ci-goals-hit-spark" d="M48 34v-7M48 58v7M36 46h-7M60 46h7M39 37l-5-5M57 55l5 5M57 37l5-5M39 55l-5 5"></path>
         <g class="ci-goals-projectile">
-          <path d="M39 37L48 46" fill="none" stroke="#143c56" stroke-width="2.8" stroke-linecap="round"></path>
-          <path d="M22 20L35 33" fill="none" stroke="#e4f9ff" stroke-width="5" stroke-linecap="round"></path>
-          <path d="M22 20L35 33" fill="none" stroke="#176480" stroke-width="2.2" stroke-linecap="round"></path>
-          <path d="M31 31l4-4 9 9-4 4z" fill="#ffce55" stroke="#77542b" stroke-width="1.3" stroke-linejoin="round"></path>
-          <path d="M35 31l5 5M33 33l5 5" stroke="#fff4c4" stroke-width="1.5"></path>
-          <path d="M11 9l13 3 6 12-10-3z" fill="#10cbd8" stroke="#07566e" stroke-width="1.8" stroke-linejoin="round"></path>
-          <path d="M11 9l3 13 12 6-3-10z" fill="#078baf" stroke="#07566e" stroke-width="1.8" stroke-linejoin="round"></path>
-          <path d="M14 12l11 11" stroke="#c5ffff" stroke-width="2" stroke-linecap="round"></path>
+          <path d="M18 16L37 33L34 36L16 18Z" fill="#16405a" stroke="#082c43" stroke-width="1" stroke-linejoin="miter"></path>
+          <path d="M19 17L35 33" stroke="#d9f6ff" stroke-width="1.4" stroke-linecap="butt"></path>
+          <path d="M10 8L32 6L26 17L31 27L20 21Z" fill="#10d3e4" stroke="#06465f" stroke-width="1.2" stroke-linejoin="miter"></path>
+          <path d="M8 10L6 32L17 26L27 31L21 20Z" fill="#048aaf" stroke="#06465f" stroke-width="1.2" stroke-linejoin="miter"></path>
+          <path d="M10 8L32 6L20 14Z" fill="#adfcff"></path>
+          <path d="M8 10L6 32L14 20Z" fill="#14bfd5"></path>
+          <path d="M10 8L26 17L31 27L20 21Z" fill="#078baa"></path>
+          <path d="M8 8L22 17L29 27L17 22Z" fill="#195670" stroke="#072f47" stroke-width="1" stroke-linejoin="miter"></path>
+          <path d="M9 9L27 26" stroke="#e0feff" stroke-width="1.4" stroke-linecap="butt"></path>
+          <path d="M28 29L32 25L39 32L33 38L26 31Z" fill="#eeb844" stroke="#694721" stroke-width="1.1" stroke-linejoin="miter"></path>
+          <path d="M29 29L33 27L37 31L33 34Z" fill="#ffe7a0"></path>
+          <path d="M31 30L35 34M29 32L33 36" stroke="#8f641e" stroke-width="1.2"></path>
+          <path d="M36 32L48 46L32 36Z" fill="#d7e6ef" stroke="#102e45" stroke-width=".9" stroke-linejoin="miter"></path>
+          <path d="M36 32L48 46L34 34Z" fill="#f5fdff"></path>
+          <path d="M34 34L48 46L32 36Z" fill="#65889d"></path>
         </g>
       </svg>`,
     loans: `

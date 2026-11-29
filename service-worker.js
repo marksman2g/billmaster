@@ -1,10 +1,10 @@
-const CACHE_NAME = "billmaster-shell-v103-icons";
+const CACHE_NAME = "billmaster-shell-v104-icons";
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=20261128-icons-2",
+  "./styles.css?v=20261128-icons-3",
   "./billmaster-config.js?v=20260601-1",
-  "./app.js?v=20261128-icons-2",
+  "./app.js?v=20261128-icons-3",
   "./assets/generated/contacts-locs-20261128.webp",
   "./manifest.json",
   "./billmaster-icon-192.png",

@@ -45,3 +45,12 @@ Next: owner visual review, then separately authorized GitHub synchronization/pub
 - Preview verified: http://127.0.0.1:4188/index.html?cachebust=20261128-icons-2#dashboard . Versioned CSS/app scripts and service-worker shell cache advanced together.
 - Independent read-only review: no Critical or Important findings; phase order, geometry, reduced-motion defaults, replay and cache versions checked. Minor stale-checkpoint wording corrected before handoff.
 - Current action: browser control released; local correction complete and ready for owner visual review. No pending dialogs, unknown writes, or app-data changes. No external publication authorized for this correction.
+
+## Owner refinement — icons-3 (complete locally)
+- Scope: sharpen only the Goals dart silhouette and spread its fins wider. Keep flight timing, center contact, target explosion, Loans and Contacts unchanged.
+- Baseline: clean main at 98ff13d. Current dart uses a round-ended line for its tip and compact, round-joined fins; these are the visual mismatch to correct.
+- Plan: use an angular, faceted steel point ending at the same (48,46) impact coordinate and wider swept fins, then verify at actual icon size and rerun all checks. No account/data changes or publication.
+- Implemented: angular faceted steel tip, bevelled gold barrel, sharp miter-joined edges and wider swept teal fins. Tip still ends at (48,46); all animation CSS and replay behavior are unchanged. Cache versions advanced together to icons-3 / shell v104.
+- Browser verified at actual 62x62 icon size: sharp silhouette and wider fins visible; at center contact dart opacity 1 and identity transform, target opacity 1/fragments 0. Later target opacity 0 and fragment opacity .868 confirms explosion still follows contact.
+- Full npm test: 82 tests and 19 route smoke checks passed; existing Node experimental TypeScript warning only. git diff --check passed. Independent read-only follow-up found no Critical, Important or Minor issues; it verified geometry, scope and cache matching, not rendered appearance.
+- Preview: http://127.0.0.1:4188/index.html?cachebust=20261128-icons-3#dashboard . Browser control released, no pending dialogs/unknown actions, no records changed, no external publication. Next: owner visual review.
