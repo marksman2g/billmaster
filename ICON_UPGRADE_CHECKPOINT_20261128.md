@@ -32,3 +32,16 @@ Baseline: main at 68c025b. Separate billmaster-next-stage checkout and its exist
 - Research/design evidence: ../../outputs/icon-tools-research-20261128.md and ../../outputs/icon-upgrade-design-20261128.md.
 
 Next: owner visual review, then separately authorized GitHub synchronization/public deployment. No temporary missing-image rename remains. No browser media/device override remains. No native desktop input was used; browser control is released at handoff.
+
+## Owner correction — icons-2 (implemented and browser-verified)
+- Authorized scope: replace the dot with a clearly recognizable thrown dart; its tip must reach the center before the target explodes. Loans must grow while green, then turn red, then burst with stylized blood across the pad. Contacts and saved app data are out of scope.
+- Baseline: clean main at 3c5477e; current local preview is port 4188.
+- Failing visual checks before edits: browser DOM contains a circle projectile, not a dart. At about 1.8 seconds into Loans, bag fill is already rgb(224,67,89) and its scale is only about 1.08. This does not satisfy the requested green growth phase.
+- Verification plan: inspect a visible shaft/fins/tip in flight and at center, then target fragments after impact; inspect a clearly enlarged green bag, a large red bag, and a broad pad splatter after the bag disappears. Recheck static reduced-motion icons, finite replay, tile sizes/navigation, and the full test suite.
+- Implemented: visible teal-finned dart with shaft, gold barrel and tip ending at the target center (48,46); embedded hold before the target breaks apart. The resting/reduced-motion icon also retains the dart. Loans grows to 1.5x while green, then turns red, shakes and bursts. Expanded stylized blood splatter overlays the loan title and most of the paper, still clipped to the pad.
+- Browser phase readbacks and screenshots: in-flight dart opacity 1, translation about (-16.4,-16.4), target 1 and fragments 0. At impact, dart matrix identity and target 1/fragments 0. After impact, target 0 and outward-rotated fragment opacity .875. Green-growth phase: scale 1.5, fill rgb(34,183,126), bag 1/splatter 0. Red phase: scale about 1.55, fill rgb(224,67,89), bag 1/splatter 0. Burst phase: bag 0/splatter 1; screenshot confirms pad coverage.
+- Reduced-motion readback: zero animated descendants in both icons, target and dart visible, bag green, splatter hidden. Both icons remain 62x62 CSS pixels. Current narrow viewport has no horizontal document overflow. Temporary media override was cleared.
+- Full npm test: 82 passing tests plus 19 route smoke checks, zero failures. Existing Node experimental TypeScript-stripping warning unchanged. git diff --check passes.
+- Preview verified: http://127.0.0.1:4188/index.html?cachebust=20261128-icons-2#dashboard . Versioned CSS/app scripts and service-worker shell cache advanced together.
+- Independent read-only review: no Critical or Important findings; phase order, geometry, reduced-motion defaults, replay and cache versions checked. Minor stale-checkpoint wording corrected before handoff.
+- Current action: browser control released; local correction complete and ready for owner visual review. No pending dialogs, unknown writes, or app-data changes. No external publication authorized for this correction.

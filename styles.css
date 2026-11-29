@@ -1877,10 +1877,10 @@ button.round-icon {
   animation: ci-goals-impact 5s ease-in-out 1 both;
 }
 .ci-goals-projectile {
-  opacity: 0;
+  opacity: 1;
   transform-box: view-box;
   transform-origin: 48px 46px;
-  animation: ci-goals-zoom-dot 5s cubic-bezier(.55,0,.9,.5) 1 both;
+  animation: ci-goals-dart-flight 5s cubic-bezier(.45,0,.75,1) 1 both;
 }
 .ci-goals-fragments path {
   opacity: 0;
@@ -2985,29 +2985,29 @@ button.round-icon {
   }
 }
 
-@keyframes ci-goals-zoom-dot {
-  0%, 16% { opacity: 0; transform: translate(-40px, -23px) scale(.5); }
-  22% { opacity: 1; transform: translate(-40px, -23px) scale(.5); }
-  42% { opacity: 1; transform: translate(0, 0) scale(1); }
-  44%, 100% { opacity: 0; transform: translate(0, 0) scale(.3); }
+@keyframes ci-goals-dart-flight {
+  0%, 8% { opacity: 0; transform: translate(-28px, -28px) scale(.8); }
+  14% { opacity: 1; transform: translate(-23px, -23px) scale(.85); }
+  39%, 48% { opacity: 1; transform: translate(0, 0) scale(1); }
+  53%, 78% { opacity: 0; transform: translate(0, 0) scale(.6); }
+  91%, 100% { opacity: 1; transform: translate(0, 0) scale(1); }
 }
 @keyframes ci-goals-impact {
-  0%, 41% { opacity: 1; transform: scale(1); }
-  44% { opacity: 1; transform: scale(1.08); }
-  48%, 71% { opacity: 0; transform: scale(.85); }
-  85%, 100% { opacity: 1; transform: scale(1); }
+  0%, 46% { opacity: 1; transform: scale(1); }
+  49% { opacity: 1; transform: scale(1.08); }
+  54%, 76% { opacity: 0; transform: scale(.85); }
+  91%, 100% { opacity: 1; transform: scale(1); }
 }
 @keyframes ci-goals-fragment-burst {
-  0%, 43% { opacity: 0; transform: translate(0,0) rotate(0deg); }
-  45% { opacity: 1; transform: translate(0,0) rotate(0deg); }
-  62% { opacity: .8; transform: translate(var(--dx),var(--dy)) rotate(var(--turn)); }
-  72%, 100% { opacity: 0; transform: translate(var(--dx),var(--dy)) rotate(var(--turn)); }
+  0%, 48% { opacity: 0; transform: translate(0,0) rotate(0deg); }
+  50% { opacity: 1; transform: translate(0,0) rotate(0deg); }
+  67% { opacity: .8; transform: translate(var(--dx),var(--dy)) rotate(var(--turn)); }
+  77%, 100% { opacity: 0; transform: translate(var(--dx),var(--dy)) rotate(var(--turn)); }
 }
 @keyframes ci-goals-impact-wave {
-  0%, 41% { opacity: 0; transform: scale(.3); }
-  44% { opacity: 1; transform: scale(.8); }
-  60% { opacity: 0; transform: scale(2.6); }
-  100% { opacity: 0; transform: scale(2.6); }
+  0%, 46% { opacity: 0; transform: scale(.3); }
+  49% { opacity: 1; transform: scale(.8); }
+  65%, 100% { opacity: 0; transform: scale(2.6); }
 }
 
 @keyframes ci-spin {
@@ -3079,37 +3079,38 @@ button.round-icon {
 }
 
 @keyframes ci-loan-paper-float {
-  0%, 43%, 65%, 100% { transform: translateY(0) rotate(0deg); }
-  47% { transform: translateY(1px) rotate(-3deg); }
-  51% { transform: translateY(-1px) rotate(2deg); }
+  0%, 49%, 67%, 100% { transform: translateY(0) rotate(0deg); }
+  53% { transform: translateY(1px) rotate(-3deg); }
+  57% { transform: translateY(-1px) rotate(2deg); }
 }
 @keyframes ci-loan-bag-pop {
-  0%, 26%, 100% { opacity: 1; transform: scale(1); }
-  38% { opacity: 1; transform: scale(1.08) rotate(-3deg); }
-  44% { opacity: 1; transform: scale(1.18) rotate(3deg); }
-  47%, 75% { opacity: 0; transform: scale(.2); }
-  90% { opacity: 1; transform: scale(1); }
+  0%, 12%, 100% { opacity: 1; transform: translate(0,0) scale(1); }
+  28%, 34% { opacity: 1; transform: translate(-12px,-4px) scale(1.5); }
+  42% { opacity: 1; transform: translate(-12px,-4px) scale(1.55); }
+  46% { opacity: 1; transform: translate(-12px,-4px) scale(1.55) rotate(-4deg); }
+  50% { opacity: 1; transform: translate(-12px,-4px) scale(1.6) rotate(4deg); }
+  54%, 82% { opacity: 0; transform: translate(-12px,-4px) scale(.15); }
+  96% { opacity: 1; transform: translate(0,0) scale(1); }
 }
 @keyframes ci-loan-green-to-red {
-  0%, 23%, 100% { fill: #22b77e; stroke: #124c48; }
-  36%, 76% { fill: #e04359; stroke: #7a2037; }
-  90% { fill: #22b77e; stroke: #124c48; }
+  0%, 34%, 100% { fill: #22b77e; stroke: #124c48; }
+  42%, 82% { fill: #e04359; stroke: #7a2037; }
+  84% { fill: #22b77e; stroke: #124c48; }
 }
 @keyframes ci-loan-splatter-burst {
-  0%, 45% { opacity: 0; transform: scale(.1); }
-  51%, 74% { opacity: 1; transform: scale(1); }
-  88%, 100% { opacity: 0; transform: scale(1); }
+  0%, 50% { opacity: 0; transform: scale(.1); }
+  56%, 82% { opacity: 1; transform: scale(1); }
+  96%, 100% { opacity: 0; transform: scale(1); }
 }
 @keyframes ci-loan-burst-flash {
-  0%, 44% { opacity: 0; transform: scale(.4); }
-  47% { opacity: 1; transform: scale(.8); }
-  60%, 100% { opacity: 0; transform: scale(1.35); }
+  0%, 50% { opacity: 0; transform: scale(.4); }
+  53% { opacity: 1; transform: scale(.8); }
+  66%, 100% { opacity: 0; transform: scale(1.35); }
 }
 @keyframes ci-loan-fragments-scatter {
-  0%, 45% { opacity: 0; transform: scale(.3); }
-  48% { opacity: 1; transform: scale(.65) rotate(-5deg); }
-  65% { opacity: 0; transform: scale(1.4) rotate(12deg); }
-  100% { opacity: 0; transform: scale(1.4) rotate(12deg); }
+  0%, 50% { opacity: 0; transform: scale(.3); }
+  54% { opacity: 1; transform: scale(.65) rotate(-5deg); }
+  71%, 100% { opacity: 0; transform: scale(1.4) rotate(12deg); }
 }
 
 @keyframes ci-review-inbox-drop {

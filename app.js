@@ -3421,9 +3421,14 @@ function commandIllustration(iconName) {
         <circle class="ci-goals-shockwave" cx="48" cy="46" r="11"></circle>
         <path class="ci-goals-hit-spark" d="M48 34v-7M48 58v7M36 46h-7M60 46h7M39 37l-5-5M57 55l5 5M57 37l5-5M39 55l-5 5"></path>
         <g class="ci-goals-projectile">
-          <path d="M29 46h14" stroke="#35cfde" stroke-width="4" stroke-linecap="round" opacity=".5"></path>
-          <circle cx="48" cy="46" r="5" fill="#16c7d9" stroke="#07566e" stroke-width="1.5"></circle>
-          <circle cx="46.5" cy="44.5" r="1.7" fill="#fff"></circle>
+          <path d="M39 37L48 46" fill="none" stroke="#143c56" stroke-width="2.8" stroke-linecap="round"></path>
+          <path d="M22 20L35 33" fill="none" stroke="#e4f9ff" stroke-width="5" stroke-linecap="round"></path>
+          <path d="M22 20L35 33" fill="none" stroke="#176480" stroke-width="2.2" stroke-linecap="round"></path>
+          <path d="M31 31l4-4 9 9-4 4z" fill="#ffce55" stroke="#77542b" stroke-width="1.3" stroke-linejoin="round"></path>
+          <path d="M35 31l5 5M33 33l5 5" stroke="#fff4c4" stroke-width="1.5"></path>
+          <path d="M11 9l13 3 6 12-10-3z" fill="#10cbd8" stroke="#07566e" stroke-width="1.8" stroke-linejoin="round"></path>
+          <path d="M11 9l3 13 12 6-3-10z" fill="#078baf" stroke="#07566e" stroke-width="1.8" stroke-linejoin="round"></path>
+          <path d="M14 12l11 11" stroke="#c5ffff" stroke-width="2" stroke-linecap="round"></path>
         </g>
       </svg>`,
     loans: `
@@ -3433,8 +3438,10 @@ function commandIllustration(iconName) {
           <rect class="ci-paper ci-loan-page" x="8" y="10" width="58" height="70" rx="8"></rect>
           <path class="ci-loan-clip" d="M27 8h18a4 4 0 0 1 4 4v8H23v-8a4 4 0 0 1 4-4z"></path>
           <path class="ci-line ci-loan-lines" d="M21 48h29M21 57h27M21 66h21"></path>
+          <text class="ci-title ci-title-loan" x="31" y="36" text-anchor="middle">Loan</text>
           <svg x="10" y="21" width="54" height="57" viewBox="10 21 54 57" overflow="hidden">
           <g class="ci-loan-splatter">
+            <path class="ci-loan-splash ci-loan-splash-impact" d="M11 30l9 4 3-10 7 11 13-9-2 12 17-6-5 11 10 6-9 8 8 14-14-3-6 10-9-10-12 7 2-13-13-4 9-10-8-8 12 1z"></path>
             <circle class="ci-loan-splash ci-loan-splash-1" cx="18" cy="40" r="3.4"></circle>
             <circle class="ci-loan-splash ci-loan-splash-2" cx="51" cy="44" r="4.8"></circle>
             <circle class="ci-loan-splash ci-loan-splash-3" cx="26" cy="70" r="3.7"></circle>
@@ -3443,12 +3450,15 @@ function commandIllustration(iconName) {
             <circle class="ci-loan-splash ci-loan-splash-6" cx="39" cy="53" r="3.1"></circle>
             <circle class="ci-loan-splash ci-loan-splash-7" cx="34" cy="43" r="4.2"></circle>
             <circle class="ci-loan-splash ci-loan-splash-8" cx="47" cy="73" r="3.2"></circle>
+            <circle class="ci-loan-splash" cx="15" cy="25" r="2.7"></circle>
+            <circle class="ci-loan-splash" cx="46" cy="25" r="3.1"></circle>
+            <circle class="ci-loan-splash" cx="60" cy="29" r="2.1"></circle>
+            <circle class="ci-loan-splash" cx="16" cy="74" r="3.1"></circle>
             <path class="ci-loan-splash ci-loan-splash-impact" d="M12 46c10-9 30-11 48-5 8 3 14 8 17 15-15-4-28-2-40 4-11 5-20 5-27 0 5-4 8-8 2-14z"></path>
             <path class="ci-loan-splash ci-loan-splash-streak" d="M12 58c13-9 34-10 51 1"></path>
-            <path class="ci-loan-splash ci-loan-splash-drip" d="M45 48c-2 8-1 16 3 23"></path>
+            <path class="ci-loan-splash ci-loan-splash-drip" d="M45 48c-2 8-1 16 3 27M23 48v24M57 47v19"></path>
           </g>
           </svg>
-          <text class="ci-title ci-title-loan" x="31" y="36" text-anchor="middle">Loan</text>
         </g>
         <g class="ci-loan-burst">
           <path d="M60 31l-8-10"></path>
