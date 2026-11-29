@@ -3399,39 +3399,41 @@ function commandIllustration(iconName) {
         <text class="ci-dollar ci-dollar-small ci-bills-dollar" x="58" y="71">$</text>
       </svg>`,
     goals: `
-      <svg class="ci-svg" viewBox="0 0 96 96" role="img">
-        <path class="ci-goals-paper" d="M26 39h34l8 8v25H26z"></path>
-        <path class="ci-goals-paper-fold" d="M60 39v8h8"></path>
+      <svg class="ci-svg" viewBox="0 0 96 96" focusable="false">
+        <ellipse class="ci-goals-shadow" cx="49" cy="85" rx="30" ry="5"></ellipse>
         <g class="ci-goals-target">
-          <circle class="ci-goals-shadow" cx="45" cy="51" r="34"></circle>
-          <circle class="ci-goals-ring ci-goals-ring-outer" cx="45" cy="51" r="31"></circle>
-          <circle class="ci-goals-ring ci-goals-ring-white" cx="45" cy="51" r="23"></circle>
-          <circle class="ci-goals-ring ci-goals-ring-pulse" cx="45" cy="51" r="16"></circle>
-          <circle class="ci-goals-ring ci-goals-ring-core" cx="45" cy="51" r="8"></circle>
-          <circle class="ci-goals-red-line ci-goals-red-line-outer" cx="45" cy="51" r="31"></circle>
-          <circle class="ci-goals-red-line ci-goals-red-line-mid" cx="45" cy="51" r="16"></circle>
+          <circle cx="49" cy="49" r="34" fill="#153454"></circle>
+          <circle cx="48" cy="46" r="33" fill="#ec5268" stroke="#aa2547" stroke-width="2"></circle>
+          <circle cx="48" cy="46" r="25" fill="#fff6eb"></circle>
+          <circle cx="48" cy="46" r="17" fill="#ec5268"></circle>
+          <circle cx="48" cy="46" r="9" fill="#fff6eb"></circle>
+          <circle cx="48" cy="46" r="4" fill="#b91c43"></circle>
+          <path d="M23 33a28 28 0 0 1 35-12" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"></path>
         </g>
-        <g class="ci-goals-dart">
-          <path class="ci-goals-dart-tip" d="M44 50l8 4-9 1"></path>
-          <path class="ci-goals-dart-barrel" d="M25 36l20 10-4 9-21-11z"></path>
-          <path class="ci-goals-dart-shaft" d="M11 31l16 8"></path>
-          <path class="ci-goals-dart-flight ci-goals-dart-flight-a" d="M13 32L1 19l2 16z"></path>
-          <path class="ci-goals-dart-flight ci-goals-dart-flight-b" d="M13 32L0 42l17 1z"></path>
-          <path class="ci-goals-dart-flight ci-goals-dart-flight-c" d="M17 34L8 22l14 6z"></path>
+        <g class="ci-goals-fragments" fill="none" stroke-width="7" stroke-linecap="round">
+          <path style="--dx:-12px;--dy:-13px;--turn:-18deg" stroke="#ec5268" d="M20 35a30 30 0 0 1 16-17"></path>
+          <path style="--dx:15px;--dy:-11px;--turn:20deg" stroke="#ec5268" d="M59 18a30 30 0 0 1 17 16"></path>
+          <path style="--dx:13px;--dy:14px;--turn:24deg" stroke="#ec5268" d="M76 58a30 30 0 0 1-17 17"></path>
+          <path style="--dx:-14px;--dy:12px;--turn:-22deg" stroke="#ec5268" d="M36 75a30 30 0 0 1-16-17"></path>
+          <path style="--dx:-8px;--dy:-10px;--turn:15deg" stroke="#ffbf47" d="M33 42a16 16 0 0 1 11-12"></path>
+          <path style="--dx:9px;--dy:10px;--turn:-15deg" stroke="#ffbf47" d="M63 50a16 16 0 0 1-11 12"></path>
         </g>
-        <path class="ci-goals-hit-spark" d="M45 43v-7M45 66v7M34 54h-7M62 54h7M37 46l-5-5M57 63l5 5M57 46l5-5M37 63l-5 5"></path>
-        <text class="ci-goals-text" x="47" y="58" text-anchor="middle">Goals</text>
-        <circle class="ci-goals-spark-dot" cx="18" cy="20" r="4"></circle>
+        <circle class="ci-goals-shockwave" cx="48" cy="46" r="11"></circle>
+        <path class="ci-goals-hit-spark" d="M48 34v-7M48 58v7M36 46h-7M60 46h7M39 37l-5-5M57 55l5 5M57 37l5-5M39 55l-5 5"></path>
+        <g class="ci-goals-projectile">
+          <path d="M29 46h14" stroke="#35cfde" stroke-width="4" stroke-linecap="round" opacity=".5"></path>
+          <circle cx="48" cy="46" r="5" fill="#16c7d9" stroke="#07566e" stroke-width="1.5"></circle>
+          <circle cx="46.5" cy="44.5" r="1.7" fill="#fff"></circle>
+        </g>
       </svg>`,
     loans: `
-      <svg class="ci-svg" viewBox="0 0 96 96" role="img">
+      <svg class="ci-svg" viewBox="0 0 96 96" focusable="false">
+        <ellipse cx="48" cy="86" rx="35" ry="5" fill="#153454" opacity=".12"></ellipse>
         <g class="ci-loan-paper">
           <rect class="ci-paper ci-loan-page" x="8" y="10" width="58" height="70" rx="8"></rect>
-          <rect class="ci-loan-page-flash" x="10" y="12" width="54" height="66" rx="7"></rect>
           <path class="ci-loan-clip" d="M27 8h18a4 4 0 0 1 4 4v8H23v-8a4 4 0 0 1 4-4z"></path>
           <path class="ci-line ci-loan-lines" d="M21 48h29M21 57h27M21 66h21"></path>
-          <path class="ci-loan-tear ci-loan-tear-1" d="M16 39l7 5-5 5 8 5"></path>
-          <path class="ci-loan-tear ci-loan-tear-2" d="M52 25l-6 7 7 5-5 8"></path>
+          <svg x="10" y="21" width="54" height="57" viewBox="10 21 54 57" overflow="hidden">
           <g class="ci-loan-splatter">
             <circle class="ci-loan-splash ci-loan-splash-1" cx="18" cy="40" r="3.4"></circle>
             <circle class="ci-loan-splash ci-loan-splash-2" cx="51" cy="44" r="4.8"></circle>
@@ -3445,6 +3447,7 @@ function commandIllustration(iconName) {
             <path class="ci-loan-splash ci-loan-splash-streak" d="M12 58c13-9 34-10 51 1"></path>
             <path class="ci-loan-splash ci-loan-splash-drip" d="M45 48c-2 8-1 16 3 23"></path>
           </g>
+          </svg>
           <text class="ci-title ci-title-loan" x="31" y="36" text-anchor="middle">Loan</text>
         </g>
         <g class="ci-loan-burst">
@@ -3461,10 +3464,14 @@ function commandIllustration(iconName) {
           <path class="ci-loan-fragment ci-loan-fragment-4" d="M82 62l10 8-12 2z"></path>
         </g>
         <g class="ci-loan-bag">
+          <g transform="translate(5 8) scale(.88)">
           <path class="ci-loan-bag-tie" d="M70 33l-6-8 7 3 7-3-4 8"></path>
           <path class="ci-money" d="M62 34c-10 8-16 19-16 31 0 10 8 17 25 17s25-7 25-17c0-12-6-23-16-31z"></path>
+          <path d="M83 40c6 7 9 15 9 24 0 10-8 14-20 14" fill="none" stroke="#074b3e" stroke-opacity=".25" stroke-width="5" stroke-linecap="round"></path>
+          <path d="M62 34h18" stroke="#f5cf83" stroke-width="4" stroke-linecap="round"></path>
           <text class="ci-dollar ci-loan-dollar" x="71" y="66" text-anchor="middle">$</text>
           <path class="ci-loan-shine" d="M58 50c2-5 6-8 11-10"></path>
+          </g>
         </g>
       </svg>`,
     notebooks: `
@@ -3553,6 +3560,7 @@ function commandIllustration(iconName) {
         <path class="ci-contact-face-line" d="M58 46c3 4 3 8-1 11M47 59c4 2 9 2 13-1"></path>
         <path class="ci-contact-highlight" d="M43 30c5-2 11-2 17 2"></path>
         <circle class="ci-contact-spark" cx="69" cy="25" r="3"></circle>
+        <image class="ci-contact-portrait" href="assets/generated/contacts-locs-20261128.webp" x="0" y="0" width="96" height="96" preserveAspectRatio="xMidYMid slice"></image>
       </svg>`,
     addresses: `
       <svg class="ci-svg ci-address-svg" viewBox="0 0 96 96" role="img">
@@ -13803,6 +13811,26 @@ function quickAction(action) {
     suppressCardEditUntil = Date.now() + 900;
     showSelectedNoteActionMenu(payload.card, payload.noteId, event.clientX, event.clientY);
   });
+
+  // SVG images can draw a broken-resource glyph over their fallback artwork.
+  document.addEventListener("error", (event) => {
+    if (event.target?.matches?.("image.ci-contact-portrait")) {
+      event.target.setAttribute("visibility", "hidden");
+    }
+  }, true);
+
+  function replayCommandIcon(event) {
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) return;
+    const tile = event.target?.closest?.(".action-tile");
+    if (!tile || (event.relatedTarget && tile.contains(event.relatedTarget))) return;
+    const illustration = tile.querySelector(".command-illustration--goals, .command-illustration--loans");
+    for (const animation of illustration?.getAnimations?.({ subtree: true }) || []) {
+      animation.currentTime = 0;
+      animation.play();
+    }
+  }
+  document.addEventListener("pointerover", replayCommandIcon);
+  document.addEventListener("focusin", replayCommandIcon);
 
   document.addEventListener("focusin", (event) => {
     if (event.target.closest?.("[data-sheet]")) {
